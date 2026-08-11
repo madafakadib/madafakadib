@@ -1,16 +1,26 @@
-## Hi there 👋
+#О себе
 
-<!--
-**madafakadib/madafakadib** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Java‑инженер с фокусом на поддерживаемой архитектуре и осознанном использовании стека. Хочу участвовать в создании продуктов и улучшать решения итеративно.
 
-Here are some ideas to get you started:
+#Мотивация
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Мне важно, чтобы код был не только рабочим, но и понятным: с чёткими границами, обоснованными решениями и возможностью безопасного рефакторинга. Нравится разбираться в деталях и применять это в реальных задачах.
+
+#Подтверждаемый опыт
+
+*JdbcTemplate: параметризация, KeyHolder для id, пакетные вставки.
+*Сервисный слой: разделение ответственности.
+*Core Java и JVM: понимаю, как код превращается в байт‑код и работает в рантайме.
+*Проекты на GitHub: публичные, с тестами и понятной структурой.
+
+#Стек
+
+Java 17+, Spring Boot, JdbcTemplate, PostgreSQL/H2, Maven/Gradle, JUnit, Git.
+
+#Контакты и статус
+
+GitHub: github.com/madafakadib
+Telegram: @madafkadib
+Открыт к предложениям.
+
+
