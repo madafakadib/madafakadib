@@ -18,8 +18,8 @@ Java 17+, Spring Boot, JdbcTemplate, PostgreSQL/H2, Maven/Gradle, JUnit, Git.
 
 # Контакты и статус
 
-GitHub: github.com/madafakadib
-Telegram: @madafkadib
-Открыт к предложениям.
+### GitHub: github.com/madafakadib
+### Telegram: @madafkadib
+### Открыт к предложениям.
 
 
